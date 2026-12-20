@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090713">
+  <meta name="description" content="VIANA AI — ruang kerja AI untuk chat, gambar, video, dan prompt kreatif.">
+  <title>VIANA AI — Creative AI Workspace</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090713;--panel:#151126;--line:#2a2141;--muted:#aaa1bd;--accent:#a78bfa;--pink:#e879f9}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#38205f 0,transparent 48%),var(--bg);color:#f8f5ff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{width:min(1050px,92%);margin:auto;padding:34px 0 56px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.08em}.logo{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,#8b5cf6,#d946ef);box-shadow:0 8px 30px #a855f755}
+    .tag{font-size:12px;color:#d8c8ff;border:1px solid #59417d;border-radius:999px;padding:7px 11px}
+    .hero{text-align:center;padding:76px 0 48px}.eyebrow{color:#c4a7ff;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+    h1{font-size:clamp(42px,8vw,76px);line-height:1.02;letter-spacing:-.055em;margin:17px 0;background:linear-gradient(90deg,#fff,#c4b5fd 55%,#f0abfc);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:610px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.7}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:13px 19px;border-radius:12px;font-weight:700;font-size:14px}.primary{background:linear-gradient(100deg,#8b5cf6,#c026d3);color:white;box-shadow:0 8px 26px #a855f744}.secondary{border:1px solid #493761;color:#eee7ff;background:#171126}
+    .grid{display:grid;grid-template-columns:repeat( auto-fit,minmax(205px,1fr));gap:14px;margin-top:18px}.card{background:linear-gradient(145deg,#19132a,#100d1b);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:160px}.ico{font-size:25px}.card h2{font-size:17px;margin:17px 0 7px}.card p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+    .note{margin-top:28px;padding:18px 20px;border:1px solid #514071;background:#171127;border-radius:15px;color:#d8cbed;font-size:13px;line-height:1.7}.note strong{color:#fff}
+    footer{text-align:center;color:#756b88;font-size:12px;margin-top:38px}
+    @media(max-width:560px){.hero{padding:58px 0 36px}.top{align-items:flex-start}.tag{font-size:10px}.hero p{font-size:15px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand"><span class="logo">✦</span><span>VIANA AI</span></div>
+      <span class="tag">CREATIVE AI WORKSPACE</span>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">Your ideas, powered by AI</div>
+      <h1>Imagine.<br> Create. Explore.</h1>
+      <p>Ruang kerja kreatif untuk mengembangkan ide, menyusun prompt, dan bekerja dengan teknologi AI dalam satu dashboard.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://vercel.com/new" target="_blank" rel="noopener">Deploy dengan Vercel ↗</a>
+        <a class="btn secondary" href="https://github.com/fiky55/Viana-ai" target="_blank" rel="noopener">Lihat Repository ↗</a>
+      </div>
+    </section>
+    <section class="grid" aria-label="Fitur VIANA AI">
+      <article class="card"><div class="ico">✧</div><h2>Chat AI</h2><p>Ajukan pertanyaan, diskusikan ide, dan kembangkan konsep bersama AI.</p></article>
+      <article class="card"><div class="ico">▧</div><h2>Text to Image</h2><p>Siapkan deskripsi visual untuk alur pembuatan gambar.</p></article>
+      <article class="card"><div class="ico">▶</div><h2>Text to Video</h2><p>Rancang adegan dan konsep video dari prompt teks.</p></article>
+      <article class="card"><div class="ico">▣</div><h2>Image to Video</h2><p>Gunakan gambar pilihan sebagai referensi konsep gerakan.</p></article>
+      <article class="card"><div class="ico">⌘</div><h2>Prompt Studio</h2><p>Susun prompt kreatif dengan struktur yang lebih jelas.</p></article>
+    </section>
+    <aside class="note">
+      <strong>Catatan deployment:</strong> file ini adalah halaman pengantar statis untuk GitHub Pages. Aplikasi VIANA AI utama menggunakan Next.js dan API server (<code>/api/chat</code>, <code>/api/image</code>, dan <code>/api/video</code>), sehingga untuk menjalankan fitur AI gunakan deployment Next.js seperti Vercel. Simpan <code>GEMINI_API_KEY</code> sebagai Environment Variable di Vercel — jangan menaruh API key di file HTML atau repository GitHub.
+    </aside>
+    <footer>© <span id="year"></span> VIANA AI · Creative workspace</footer>
+  </main>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
